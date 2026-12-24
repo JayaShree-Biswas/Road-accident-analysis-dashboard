@@ -65,7 +65,7 @@ The goal of this project is to turn raw accident records into a decision-support
 
 ## 4. Dataset Description
 
-The source file, `https://github.com/Sounak-Kundu/Road-Accident-Analysis-Dashboard/blob/main/Road%20Accident%20Analysis.pptx`, contains **10,000 accident records** from **January 2005 to December 2015**.
+The source file, 'https://github.com/JayaShree-Biswas/Road-accident-analysis-dashboard/blob/main/RoadAccidentAnalysis_Dashboard.pbix', contains **10,000 accident records** from **January 2005 to December 2015**.
 
 ### Data Model
 
